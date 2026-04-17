@@ -1,0 +1,57 @@
+16:32:20.646 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml"
+16:32:20.953 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml
+
+16:32:24.843 [main] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:32:25.484 [main] INFO  testCases.TC001_AccountRegestration - Clicked on Register link 
+16:32:25.491 [main] INFO  testCases.TC001_AccountRegestration - Provided Register details  
+16:32:28.413 [main] INFO  testCases.TC001_AccountRegestration - Inserted All Details 
+16:32:28.532 [main] ERROR testCases.TC001_AccountRegestration - Test Failed .....
+16:32:28.532 [main] DEBUG testCases.TC001_AccountRegestration - Debug  .....
+16:33:36.274 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml"
+16:33:36.506 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml
+
+16:33:39.053 [main] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:33:39.618 [main] INFO  testCases.TC001_AccountRegestration - Clicked on Register link 
+16:33:39.622 [main] INFO  testCases.TC001_AccountRegestration - Provided Register details  
+16:33:41.897 [main] INFO  testCases.TC001_AccountRegestration - Inserted All Details 
+16:33:41.965 [main] INFO  testCases.TC001_AccountRegestration - *********Finished  TC001_AccountRegestration ***********
+16:34:41.635 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml"
+16:34:41.893 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml
+
+16:45:26.925 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml"
+16:45:27.192 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dsk27\eclipse-workspace\OpenCartV121\master.xml
+
+16:46:09.064 [main] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:46:09.609 [main] INFO  testCases.TC001_AccountRegestration - Clicked on Register link 
+16:46:09.618 [main] INFO  testCases.TC001_AccountRegestration - Provided Register details  
+16:46:11.119 [main] INFO  testCases.TC001_AccountRegestration - Inserted All Details 
+16:46:11.170 [main] INFO  testCases.TC001_AccountRegestration - *********Finished  TC001_AccountRegestration ***********
+16:55:54.246 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dsk27\eclipse-workspace\OpenCartV121\crossbrowser.xml"
+16:55:54.515 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dsk27\eclipse-workspace\OpenCartV121\crossbrowser.xml
+
+16:55:57.473 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:55:57.579 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:55:58.128 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestration - Clicked on Register link 
+16:55:58.135 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestration - Provided Register details  
+16:55:58.249 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestration - Clicked on Register link 
+16:55:58.255 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestration - Provided Register details  
+16:56:02.069 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:56:02.140 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestration - Inserted All Details 
+16:56:02.160 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestration - Inserted All Details 
+16:56:02.222 [TestNG-tests-3] INFO  testCases.TC001_AccountRegestration - *********Finished  TC001_AccountRegestration ***********
+16:56:02.229 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestration - *********Finished  TC001_AccountRegestration ***********
+16:56:02.864 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestration - Clicked on Register link 
+16:56:02.865 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestration - Provided Register details  
+16:56:05.479 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestration - Inserted All Details 
+16:56:05.567 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestration - *********Finished  TC001_AccountRegestration ***********
+16:56:29.750 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\dsk27\eclipse-workspace\OpenCartV121\crossbrowser.xml"
+16:56:30.021 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\dsk27\eclipse-workspace\OpenCartV121\crossbrowser.xml
+
+16:56:35.517 [TestNG-tests-1] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
+16:56:36.413 [TestNG-tests-2] INFO  testCases.TC001_AccountRegestration - *********Starting TC001_AccountRegestration ***********
